@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "このツールを論文などで使った場合は、次のとおり引用してください。あわせて SpeciesNet の論文（references を参照）も引用してください。If you use this software, please cite it as below, and also cite the SpeciesNet paper listed under references."
+title: "Bear detection and summary tool for camera trap images using SpeciesNet"
+type: software
+authors:
+  - family-names: Terayama
+    given-names: Kana
+  - family-names: Tochigi
+    given-names: Kahoko
+  - family-names: Fukasawa
+    given-names: Keita
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+repository-code: "https://github.com/KanaTerayama/speciesnet-bear-summary"
+keywords:
+  - camera trap
+  - SpeciesNet
+  - bear
+  - relative abundance index
+references:
+  - type: article
+    title: "To crop or not to crop: Comparing whole-image and cropped classification on a large dataset of camera trap images"
+    authors:
+      - family-names: Gadot
+        given-names: Tomer
+      - family-names: Istrate
+        given-names: Ștefan
+      - family-names: Kim
+        given-names: Hyungwon
+      - family-names: Morris
+        given-names: Dan
+      - family-names: Beery
+        given-names: Sara
+      - family-names: Birch
+        given-names: Tanya
+      - family-names: Ahumada
+        given-names: Jorge
+    journal: "IET Computer Vision"
+    year: 2024
+    volume: 18
+    issue: 8
+    start: 1193
+    end: 1208
+    doi: "10.1049/cvi2.12318"
